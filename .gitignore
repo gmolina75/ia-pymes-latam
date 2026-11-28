@@ -1,0 +1,23 @@
+# Archivos del sistema
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Documentos originales (archivos fuente, no para publicar)
+*.docx
+*.pdf
+*.pptx
+*.pptd
+*.gslides
+*.gdoc
+
+# Carpeta del taller (contenido ya migrado a docs/)
+Taller ejecutivo/
+ia para pimes segun LLMs/
+
+# Archivos de configuración local
+.vscode/
+.idea/
+
+# Logs
+*.log

@@ -1,0 +1,82 @@
+name: 📅 Actualización semestral
+description: Template para la actualización semestral (junio y diciembre)
+title: "[Semestral] Actualización junio 2027"
+labels: ["semestral", "actualizacion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Checklist de actualización semestral (junio 2027)
+
+        **Fecha objetivo:** 1-15 junio 2027
+
+  - type: checkboxes
+    id: regulacion
+    attributes:
+      label: Regulación (verificar en fuentes oficiales)
+      options:
+        - label: AI Act UE - estado de aplicación (sanciones, guías, normas armonizadas)
+        - label: Digital Omnibus - ¿aprobado? ¿modifica calendarios AI Act?
+        - label: Brasil PL 2338/2023 - ¿operativo? (Senado aprobó dic-2024)
+        - label: Chile Ley IA - ¿aprobada? (proyecto mayo-2024)
+        - label: México - ¿avances en las 58+ iniciativas?
+        - label: Colombia PL 043/2025 - ¿segundo debate?
+        - label: Ecuador - Ley 31814 + DS 115-2025 operativa
+        - label: Perú / El Salvador / Argentina / Uruguay - novedades
+
+  - type: checkboxes
+    id: precios
+    attributes:
+      label: Precios herramientas (verificar en web oficial)
+      options:
+        - label: ChatGPT (openai.com/pricing)
+        - label: Microsoft 365 Copilot (microsoft.com/microsoft-365/microsoft-365-copilot/pricing)
+        - label: Google Gemini (workspace.google.com/pricing)
+        - label: Claude (anthropic.com/pricing)
+        - label: Zapier / Make / n8n (páginas oficiales)
+        - label: Canva / HubSpot / Otter / Fireflies
+
+  - type: checkboxes
+    id: tecnologia
+    attributes:
+      label: Tecnología (fuentes primarias)
+      options:
+        - label: AI Index 2026 (Stanford HAI) - ¿publicado?
+        - label: McKinsey State of AI 2026 - ¿publicado?
+        - label: Gartner - actualizaciones sobre agentes (40% apps / >40% cancelados)
+        - label: Modelos abiertos / small models - nuevos lanzamientos
+        - label: RAG - avances (agentic RAG, chunking semántico)
+        - label: MCP (Model Context Protocol) - adopción real
+
+  - type: checkboxes
+    id: documentos
+    attributes:
+      label: Actualizar en el repo
+      options:
+        - label: docs/IA-para-Pymes-IA-Latam-2027-design.md (sección 4 Horizonte 2027)
+        - label: docs/kit/06-tabla-herramientas-precios.md (precios nuevos)
+        - label: docs/kit/01-politica-uso-ia.md (si cambia normativa)
+        - label: docs/kit/04-checklist-gobernanza.md (si cambia AI Act)
+        - label: docs/index.html (landing page - cifras y fechas)
+        - label: README.md (versión y fecha)
+
+  - type: textarea
+    id: notas
+    attributes:
+      label: Notas adicionales
+      description: Cambios significativos, nuevas fuentes, decisiones de alcance
+      placeholder: |
+        - Nueva fuente primaria: ...
+        - Cambio de alcance: ...
+        - Decisión: ...
+
+  - type: markdown
+    attributes:
+      value: |
+        ---
+        **Proceso:**
+        1. Completar este issue con hallazgos
+        2. Crear branch `update/junio-2027`
+        3. Editar archivos
+        4. PR → revisar CI → merge a `main`
+        5. GitHub Pages publica automáticamente

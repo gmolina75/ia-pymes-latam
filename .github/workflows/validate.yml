@@ -1,0 +1,29 @@
+name: Validar documento
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+    - name: Verificar estructura HTML
+      run: |
+        if grep -q "<!DOCTYPE html>" docs/index.html; then
+          echo "HTML válido"
+        else
+          echo "HTML sin DOCTYPE"
+          exit 1
+        fi
+    - name: Verificar README existe
+      run: |
+        if [ -f README.md ]; then
+          echo "README presente"
+        else
+          echo "README faltante"
+          exit 1
+        fi
